@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|c:\\users\\hp\\onedrive\\documentos\\gestion_restaurantes\\gestion_restaurantes\\gestion_restaurantes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|solutionrelative:gestion_restaurantes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|c:\\users\\hp\\onedrive\\documentos\\gestion_restaurantes\\gestion_restaurantes\\gestion_restaurantes\\controllers\\menuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|solutionrelative:gestion_restaurantes\\controllers\\menuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|c:\\users\\hp\\onedrive\\documentos\\gestion_restaurantes\\gestion_restaurantes\\gestion_restaurantes\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|solutionrelative:gestion_restaurantes\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Migrations\\20260227140139_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Gestion_Restaurantes\\Migrations\\20260227140139_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|c:\\users\\hp\\onedrive\\documentos\\gestion_restaurantes\\gestion_restaurantes\\gestion_restaurantes\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|solutionrelative:gestion_restaurantes\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|c:\\users\\hp\\onedrive\\documentos\\gestion_restaurantes\\gestion_restaurantes\\gestion_restaurantes\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|solutionrelative:gestion_restaurantes\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|c:\\users\\hp\\onedrive\\documentos\\gestion_restaurantes\\gestion_restaurantes\\gestion_restaurantes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|solutionrelative:gestion_restaurantes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|c:\\users\\hp\\onedrive\\documentos\\gestion_restaurantes\\gestion_restaurantes\\gestion_restaurantes\\data\\restaurantecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|solutionrelative:gestion_restaurantes\\data\\restaurantecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|c:\\users\\hp\\onedrive\\documentos\\gestion_restaurantes\\gestion_restaurantes\\gestion_restaurantes\\migrations\\20260227140411_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE138326-B106-4941-A5CD-1F374B387F2C}|Gestion_Restaurantes\\Gestion_Restaurantes.csproj|solutionrelative:gestion_restaurantes\\migrations\\20260227140411_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Gestion_Restaurantes\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Gestion_Restaurantes\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:13:24.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenusController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Controllers\\MenusController.cs",
+              "RelativeDocumentMoniker": "Gestion_Restaurantes\\Controllers\\MenusController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Controllers\\MenusController.cs",
+              "RelativeToolTip": "Gestion_Restaurantes\\Controllers\\MenusController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:09:18.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260227140411_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Migrations\\20260227140411_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Gestion_Restaurantes\\Migrations\\20260227140411_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Migrations\\20260227140411_InitialCreate.cs",
+              "RelativeToolTip": "Gestion_Restaurantes\\Migrations\\20260227140411_InitialCreate.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:04:12.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260227140139_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Migrations\\20260227140139_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Gestion_Restaurantes\\Migrations\\20260227140139_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Migrations\\20260227140139_InitialCreate.cs",
+              "RelativeToolTip": "Gestion_Restaurantes\\Migrations\\20260227140139_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:01:40.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Program.cs",
+              "RelativeDocumentMoniker": "Gestion_Restaurantes\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Program.cs",
+              "RelativeToolTip": "Gestion_Restaurantes\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:58:44.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\appsettings.json",
+              "RelativeDocumentMoniker": "Gestion_Restaurantes\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\appsettings.json",
+              "RelativeToolTip": "Gestion_Restaurantes\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-27T13:57:10.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RestauranteContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Data\\RestauranteContext.cs",
+              "RelativeDocumentMoniker": "Gestion_Restaurantes\\Data\\RestauranteContext.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Data\\RestauranteContext.cs",
+              "RelativeToolTip": "Gestion_Restaurantes\\Data\\RestauranteContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:55:06.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Gestion_Restaurantes\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Models\\Cliente.cs",
+              "RelativeToolTip": "Gestion_Restaurantes\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvw0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:53:48.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Models\\Menu.cs",
+              "RelativeDocumentMoniker": "Gestion_Restaurantes\\Models\\Menu.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Gestion_Restaurantes\\Gestion_Restaurantes\\Gestion_Restaurantes\\Models\\Menu.cs",
+              "RelativeToolTip": "Gestion_Restaurantes\\Models\\Menu.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:52:12.448Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
